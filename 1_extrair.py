@@ -1,3 +1,5 @@
+#Revisão da fase de extração
+
 """
 1_extrair.py
 Fase 1 - Extração e camada Raw.
